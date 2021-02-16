@@ -1,0 +1,16 @@
+Prioritized Task list:
+- Dark mode (will be added with customization)
+- Month / Week / Day views
+- Repeatable Tasks
+- Full Calendar view
+- Login / Registration (will likely be provided)
+- In-progress / Completed Columns
+- Labels / Folders
+    - Prioritization
+    - General Tasks list
+- Customization:
+    - Dark Mode
+    - Remove flicker
+    - Beautify
+- Drag and Drop
+- 3rd Party Application Support
