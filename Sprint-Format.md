@@ -1,4 +1,4 @@
-* Meetings: will be held every Sunday at 1:00pm. The day and time are not set-in stone and can be moved if necessary. If you are unable to make it to the meeting, let the group know and someone will fill you in on that weeks meeting. 
+* Meetings: will be held every Saturday at 1:00pm. The day and time are not set-in stone and can be moved if necessary. If you are unable to make it to the meeting, let the group know and someone will fill you in on that weeks meeting. 
 
 * Meeting content: Generally, we will discuss who is doing what for that particular sprint. Tasks requiring more than one person will be done by teams of two and that team will have a discord chat channel. We will also discuss anything else that needs to be discussed that particular week. 
 
