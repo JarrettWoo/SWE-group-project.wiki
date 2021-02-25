@@ -2,7 +2,7 @@
 
 * Meeting content: Each meeting we will do a quick rundown of the previous sprint; discuss any changes that need implemented; and plan for the weeks to come. 
 
-* Reports: There is no need for daily reports, but you should report every day that you are working on something with a brief description of what you got done. There is a daily reports chat in discord, post there at least once a week. 
+* Reports: At the command of our lord and savior Dr. Delozier daily reports are required. Before the end of each day submit a YTI report in the proper chat.
 
 * Problems: If there is a question that you have about a specific task, ask about it in the discord in the appropriate channel or you can post it on the GitHub as a comment or issue. 
 
